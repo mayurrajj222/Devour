@@ -1,0 +1,33 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - setup.dart
+    - aether_linter.dart
+  language:
+    strict-casts: true
+    strict-inference: true
+    strict-raw-types: true
+  errors:
+    missing_return: error
+    must_be_immutable: error
+    must_call_super: error
+    invalid_use_of_protected_member: error
+    parameter_assignments: error
+    sort_unnamed_constructors_first: ignore
+
+linter:
+  rules:
+    - always_declare_return_types
+    - avoid_print
+    - avoid_empty_else
+    - cancel_subscriptions
+    - close_sinks
+    - empty_catches
+    - no_logic_in_create_state
+    - prefer_single_quotes
+    - prefer_final_fields
+    - prefer_final_locals
+    - unawaited_futures
+    - always_specify_types
+    - avoid_dynamic_calls
